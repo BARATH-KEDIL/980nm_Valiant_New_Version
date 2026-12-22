@@ -1,0 +1,20 @@
+name: DWIN check
+
+on:
+  pull_request:
+  push:
+    branches: [main, Development, integration-development]
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test the check script
+        run: python tools/test_dwin_check.py
+      - name: Check DWIN_SET
+        run: python tools/dwin_check.py

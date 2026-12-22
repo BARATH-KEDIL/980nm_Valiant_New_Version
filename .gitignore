@@ -1,0 +1,23 @@
+# Windows and macOS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Backup and temporary files
+*.bak
+*.BAK
+*.tmp
+*.TMP
+*.old
+*~
+~$*
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+
+# Zips of the build: commit the folder, not a zip
+*.zip
+*.rar
+*.7z
