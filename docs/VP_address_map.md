@@ -20,6 +20,9 @@ Type: Int (2 bytes), Long (4 bytes), Text, Icon, Key event. Words: how many 2-by
 
 | VP | Name | Type | Words | Range | Page | Written by | Notes |
 |---|---|---|---|---|---|---|---|
+| 0x1000-0x1022 | Key events and control states | Key event / Int | 1 | 0x1000-0x1022 | Multiple | Touch and display firmware | Addresses used by 13TouchFile.bin and 14ShowFile.bin |
+| 0x1100-0x1361 | Icon and state variables | Icon | 1 | 0x1100-0x1361 | Multiple | Firmware | Addresses used by icon controls in 14ShowFile.bin |
+| 0x2000-0x2920 | Text and numeric display variables | Text / Int | 1 | 0x2000-0x2920 | Multiple | Firmware | Addresses used by text controls in 14ShowFile.bin |
 
 ## Key values
 
